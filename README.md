@@ -95,14 +95,6 @@ An interactive **Decomposition Tree**, a **Key Influencers** analysis, and prior
 Open `dashboard/Attrition_Employee_Analysis.pbix` in Power BI Desktop. Use the **Age Group**, **Job Role**, and **Department** slicers to filter, and the **Reset** button to clear them. Use the page buttons to switch between **Overview** and **Key Insight**. On page 2, click the **`(+)`** nodes of the Decomposition Tree to drill into the `237` leavers.
 
 ---
-## Author
-Dian Ayu Fauziah
-
-LinkedIn: linkedin.com/in/dian-fauziah
-
-GitHub: github.com/Dianayuww
-
-Portfolio: college-rust-five.vercel.app
 
 ## Repository Structure
 ```text
@@ -116,7 +108,8 @@ hr-employee-attrition-powerbi/
 └── assets/
     ├── dashboard_page1_overview.jpeg
     └── dashboard_page2_insights.jpeg
-Author
+
+## Author
 Dian Ayu Fauziah
 
 LinkedIn: linkedin.com/in/dian-fauziah
