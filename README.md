@@ -8,10 +8,12 @@ An end-to-end **People & HR Analytics** dashboard built in **Microsoft Power BI*
 
 ### Page 1: HR Executive Overview
 Monitors overall workforce health, departmental turnover rates against the `16.1%` company baseline, demographic risk segments, and compensation disparities.
+
 ![HR Executive Overview](assets/dashboard_page1_overview.jpeg)
 
 ### Page 2: Root Cause Diagnostics & HR Action Plan
 Features an interactive **Decomposition Tree** (attrition mind map), **AI Key Influencers** correlation analysis, and prioritized HR interventions.
+
 ![Root Cause & Recommendations](assets/dashboard_page2_insights.jpeg)
 
 ---
