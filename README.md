@@ -1,94 +1,126 @@
-# 📊 HR Employee Attrition & Retention Analysis (Power BI)
+# HR Employee Attrition & Retention Analysis (Power BI)
 
-An end-to-end **People & HR Analytics** dashboard built in **Microsoft Power BI** using the IBM HR Analytics dataset (`N = 1,470` employees, `237` attrition cases). This project diagnoses the primary drivers of employee turnover and translates analytical findings into actionable HR retention strategies.
+A two-page interactive **Power BI** dashboard built on the IBM HR Analytics dataset (`1,470` employees, `237` attrition cases). It shows which employee groups leave most often and which factors are associated with leaving, then turns the findings into HR actions worth testing. Built as a portfolio project to practice Power BI.
 
 ---
 
-## 🖼️ Dashboard Preview
+## Dashboard Preview
 
 ### Page 1: HR Executive Overview
-Monitors overall workforce health, departmental turnover rates against the `16.1%` company baseline, demographic risk segments, and compensation disparities.
+Workforce health at a glance: department and segment attrition rates against the `16.1%` company baseline, demographic risk groups, and the income gap between leavers and stayers.
 
 ![HR Executive Overview](assets/dashboard_page1_overview.jpeg)
 
-### Page 2: Root Cause Diagnostics & HR Action Plan
-Features an interactive **Decomposition Tree** (attrition mind map), **AI Key Influencers** correlation analysis, and prioritized HR interventions.
+### Page 2: Attrition Drivers and HR Action Plan
+An interactive **Decomposition Tree**, a **Key Influencers** analysis, and prioritized HR actions.
 
-![Root Cause & Recommendations](assets/dashboard_page2_insights.jpeg)
-
----
-
-## 🎯 Business Questions
-1. **Workforce Baseline:** What is the overall employee attrition rate, and which departments or job roles exceed the company benchmark?
-2. **Workload & Wellbeing:** How strongly do overtime (`OverTime`) and `Work-Life Balance` scores impact employee turnover?
-3. **Demographics & Tenure:** Which age groups, tenure brackets, marital statuses, and commute distances show the highest vulnerability to resigning?
-4. **Compensation Gap:** Is there a measurable monthly income disparity between retained employees and those who left across departments?
+![Attrition Drivers and Recommendations](assets/dashboard_page2_insights.jpeg)
 
 ---
 
-## 📐 KPI & Metric Definitions
-* **Total Employees:** Total headcount in the dataset (`1,470`).
-* **Attrition Count:** Total number of employees with `Attrition = "Yes"` (`237`).
-* **Active Employees:** `Total Employees - Attrition Count` (`1,233`).
-* **Attrition Rate (%):** `Attrition Count ÷ Total Employees` (`16.1%` company-wide baseline).
-* **Average Monthly Income:** Mean monthly salary across active and departed segments (`$6,503` overall).
+## Business Questions
+1. **Baseline:** What is the overall attrition rate, and which departments and job roles are above it?
+2. **Workload and wellbeing:** How are overtime and work-life balance related to turnover?
+3. **Demographics and tenure:** Which age groups, tenure brackets, marital statuses, and commute distances show the highest attrition?
+4. **Compensation:** Is there a visible income gap between employees who stayed and those who left, by department?
 
 ---
 
-## 🔍 Key Findings & Quantitative Insights
+## KPI Definitions
+- **Total Employees:** headcount in the dataset (`1,470`).
+- **Attrition Count:** employees with `Attrition = "Yes"` (`237`).
+- **Active Employees:** Total Employees minus Attrition Count (`1,233`).
+- **Attrition Rate:** `Attrition Count / Total Employees` (`16.1%` overall). For a segment: `leavers in the segment / employees in the segment`.
+- **Average Monthly Income:** mean monthly income across all employees (`$6,503`).
 
-1. **Overtime & Burnout Are the Strongest Churn Multipliers (`3x` Risk):**
-   * Employees working overtime (`OverTime = Yes`) resign at a **30.5%** rate—nearly **3x higher** than non-overtime staff (**10.4%**).
-   * **AI Key Influencers** confirms that `OverTime = Yes` increases the likelihood of attrition by **2.93x**, while employees with the lowest Work-Life Balance (`Scale 1 = Bad`) record a **31.3%** attrition rate.
-2. **High-Risk Roles & Departments (`Sales Representative` at `39.8%`):**
-   * **Sales (`20.6%`)** and **Human Resources (`19.0%`)** exceed the `16.1%` company benchmark, whereas **R&D (`13.8%`)** remains below average.
-   * **Sales Representatives** experience the highest role-level turnover at **39.8%**, surging to **58.3%** among those reporting low job satisfaction (`Scale 1`). **Laboratory Technicians** follow at **23.9%**.
-3. **Early-Tenure & Young Talent Vulnerability:**
-   * Nearly **1 in 3** new hires leave within their first year (`0–1 yr` tenure attrition: **34.9%**), dropping steadily to **8.1%** for employees staying `10+ years`.
-   * Employees aged **`< 25` years** show a **39.2%** attrition rate (`2.70x` higher likelihood), and **Single** employees resign at **25.5%** (vs. `12.5%` Married and `10.1%` Divorced).
-4. **Compensation Gap & Long-Distance Commute Friction:**
-   * Departed employees earned substantially less than retained peers across every department—most notably in **HR (`$3.7K` vs `$7.3K`)** and **R&D (`$4.1K` vs `$6.6K`)**.
-   * Employees commuting **`> 20 km` (Far)** exhibit a **21.4%** attrition rate compared to **14.1%** for those living near the office (`1–9 km`).
+> **Color Coding:** Orange bars (`#D97706`) represent segments above the `16.1%` baseline; gray and green bars (`#1B4332`) are at or below it.
 
 ---
 
-## 💡 Actionable HR Recommendations
+## Key Findings
 
-| Focus Area | Strategic Action Plan | Target Segment |
+1. **Overtime is the top-ranked factor.**
+   - Employees working overtime leave at **30.5%**, about **3x** the rate of those who don't (**10.4%**).
+   - **Key Influencers** ranks `"OverTime is Yes"` first (**2.93x** higher likelihood of attrition). Employees with the lowest work-life balance score (`1 = Bad`) show **31.3%** attrition.
+2. **Sales roles and two departments sit above the baseline.**
+   - **Sales (20.6%)** and **Human Resources (19.0%)** exceed `16.1%`; **Research & Development (13.8%)** is below it.
+   - **Sales Representatives** have the highest role-level attrition (**39.8%**), reaching **58.3%** among those with job satisfaction `1`. **Laboratory Technicians** follow at **23.9%**.
+3. **New hires and younger employees leave most.**
+   - About 1 in 3 employees leave in their first year (**34.9%**), falling to **8.1%** after 10 years.
+   - Employees under 25 show **39.2%** attrition (**2.70x**), and single employees **25.5%** (vs. **12.5%** married and **10.1%** divorced).
+4. **Leavers earn less, and long commutes show higher attrition.**
+   - Average monthly income of leavers is lower in every department: **HR `$3.7K` vs `$7.3K`**, **R&D `$4.1K` vs `$6.6K`**, **Sales `$5.9K` vs `$7.2K`**. Part of this gap likely reflects seniority, since leavers skew young and junior.
+   - Employees commuting `20+ km` leave at **21.4%**, vs **14.1%** for those within `1–9 km`.
+
+---
+
+## Suggested HR Actions (Hypotheses to Test)
+
+| Focus Area | Suggested Action | Target Segment |
 | :--- | :--- | :--- |
-| **1. Burnout & Overtime Control** | Conduct shift/workload audits, enforce monthly overtime caps, and trigger wellness check-ins for teams with recurring overtime. | Overtime Staff (`30.5%`) & WLB Score 1 (`31.3%`) |
-| **2. Sales & 1st-Year Retention** | Restructure commission tiers and quota targets for junior sales staff; launch a structured 90-day onboarding & mentorship program. | Sales Reps (`39.8%`), Age `<25` (`39.2%`), Tenure `0–1 yr` (`34.9%`) |
-| **3. Pay Equity & Commute Flexibility** | Perform entry-level salary benchmarking to close pay gaps and introduce hybrid work arrangements or commuter subsidies. | Entry-level HR/R&D & Commuters `>20 km` (`21.4%`) |
+| **Overtime and workload** | Audit workload and shift distribution; test monthly overtime caps and wellness check-ins for teams with recurring overtime | Overtime staff (`30.5%`), work-life balance score 1 (`31.3%`) |
+| **Sales and first-year retention** | Review Sales role design and compensation structure *(the dataset has no commission data)*; pilot a structured 90-day onboarding and mentoring program | Sales Representatives (`39.8%`), age under 25 (`39.2%`), tenure `0–1 yr` (`34.9%`) |
+| **Pay and commute** | Benchmark entry-level pay; test hybrid work or commuter support | Entry-level HR and R&D staff, commuters over `20 km` (`21.4%`) |
 
-* **Projected Retention Impact:** Addressing top overtime and sales bottlenecks targets reducing overall attrition from **`16.1%` to `< 12.0%`**.
-
----
-
-## 🛠️ Data Preparation & Technical Stack
-* **Tools:** Microsoft Power BI Desktop (Power Query, DAX, Decomposition Tree, AI Key Influencers).
-* **Data Cleaning & Feature Engineering (Power Query):**
-  * Removed non-informative constant columns (`EmployeeCount`, `Over18`, `StandardHours`).
-  * Engineered custom analytical groupings: **Age Group** (`<25`, `25–34`, `35–44`, `>44`), **Tenure Brackets** (`0–1 yr`, `2–5 yrs`, `6–10 yrs`, `10+ yrs`), and **Distance Group** (`Near 1–9 km`, `Medium 10–19 km`, `Far 20+ km`).
-  * Implemented dynamic DAX conditional formatting (`#D97706` Burnt Orange for segments above the `16.1%` baseline vs. muted gray/green for below-baseline segments).
+> **Illustrative goal (not modeled):** Reduce attrition from `16.1%` to below `12.0%`. This is a planning example only—the dataset has no cost or intervention data to project the real impact.
 
 ---
 
-## ⚠️ Limitations & Scope
-* **Training / Synthetic Dataset:** Sourced from Kaggle (*IBM HR Analytics Employee Attrition & Performance*). Patterns represent this sample dataset only and should not be generalized as universal industry benchmarks.
-* **Correlation vs. Causality:** Visuals such as *AI Key Influencers* identify statistical associations with attrition rather than direct causal proof.
-* **Small Segment Sizes:** Certain matrix intersections (e.g., *Research Director* at satisfaction scales `1` and `4`) contain zero records (`Blank = No data`).
+## Data Preparation and Tools
+- **Tools:** Microsoft Power BI Desktop (Power Query, DAX, Decomposition Tree, Key Influencers).
+- **Cleaning and feature engineering (Power Query):**
+  - Removed constant columns (`EmployeeCount`, `Over18`, `StandardHours`).
+  - Created groupings: **Age Group** (`<25`, `25–34`, `35–44`, `>44`), **Tenure** (`0–1 yr`, `2–5 yrs`, `6–10 yrs`, `10+ yrs`), and **Distance Group** (`Near 1–9 km`, `Medium 10–19 km`, `Far 20+ km`).
+  - Applied DAX conditional formatting (orange for segments above the `16.1%` baseline, gray or green for those at or below it).
 
 ---
 
-## 📂 Repository Structure
+## Data Source
+- **Source:** [IBM HR Analytics Employee Attrition & Performance (Kaggle)](https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset)
+- **License:** See the dataset page on Kaggle.
+- **Note:** This is a training dataset, not data from a real company.
+
+---
+
+## Limitations
+- **Practice dataset:** Results describe this sample only and should not be read as industry benchmarks.
+- **Correlation, not causation:** Charts and Key Influencers show associations, not proof of cause. Differences such as the income gap may be explained by other factors, for example age and seniority.
+- **Single snapshot:** The data has no time dimension, so the tenure chart compares employees at different tenures at one point in time, not a trend.
+- **Small segments:** Some groups are small, so their rates can swing widely. Some matrix cells are blank because they contain no records (for example *Research Director* at satisfaction `1` and `4`).
+- **Missing context:** No cost-of-attrition, commission, or exit-interview data is available.
+
+---
+
+## How to Use the Dashboard
+Open `dashboard/Attrition_Employee_Analysis.pbix` in Power BI Desktop. Use the **Age Group**, **Job Role**, and **Department** slicers to filter, and the **Reset** button to clear them. Use the page buttons to switch between **Overview** and **Key Insight**. On page 2, click the **`(+)`** nodes of the Decomposition Tree to drill into the `237` leavers.
+
+---
+## Author
+Dian Ayu Fauziah
+
+LinkedIn: linkedin.com/in/dian-fauziah
+
+GitHub: github.com/Dianayuww
+
+Portfolio: college-rust-five.vercel.app
+
+## Repository Structure
 ```text
 hr-employee-attrition-powerbi/
 ├── README.md
 ├── data/
-│   └── WA_Fn-UseC_-HR-Employee-Attrition.csv
+│   └── HR-Employee-Attrition.csv
 ├── dashboard/
 │   ├── Attrition_Employee_Analysis.pbix
 │   └── Attrition_Employee_Analysis.pdf
 └── assets/
     ├── dashboard_page1_overview.jpeg
     └── dashboard_page2_insights.jpeg
+Author
+Dian Ayu Fauziah
+
+LinkedIn: linkedin.com/in/dian-fauziah
+
+GitHub: github.com/Dianayuww
+
+Portfolio: college-rust-five.vercel.app
