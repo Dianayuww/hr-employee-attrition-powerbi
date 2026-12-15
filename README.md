@@ -108,7 +108,7 @@ hr-employee-attrition-powerbi/
 └── assets/
     ├── dashboard_page1_overview.jpeg
     └── dashboard_page2_insights.jpeg
-
+```text
 ## Author
 Dian Ayu Fauziah
 
