@@ -108,12 +108,12 @@ hr-employee-attrition-powerbi/
 └── assets/
     ├── dashboard_page1_overview.jpeg
     └── dashboard_page2_insights.jpeg
-```text
+```
 ## Author
 Dian Ayu Fauziah
 
-LinkedIn: linkedin.com/in/dian-fauziah
+LinkedIn: https://linkedin.com/in/dian-fauziah
 
-GitHub: github.com/Dianayuww
+GitHub: https://github.com/Dianayuww
 
-Portfolio: college-rust-five.vercel.app
+Portfolio: https://college-rust-five.vercel.app
