@@ -112,7 +112,7 @@ hr-employee-attrition-powerbi/
 ## Author
 Dian Ayu Fauziah
 
-LinkedIn: https://linkedin.com/in/dian-fauziah
+LinkedIn: https://linkedin.com/in/dian-ayu-fauziah
 
 GitHub: https://github.com/Dianayuww
 
